@@ -1,0 +1,14 @@
+{
+  "enable": true,
+  "enableDynamicSkull": true,
+  "enableTransparentSkin": true,
+  "forceLoadAllTextures": true,
+  "loadlist": [
+    {
+      "name": "AbiProject",
+      "type": "MojangAPI",
+      "apiRoot": "https://abiclub.of.by/api/yggdrasil/api/",
+      "sessionRoot": "https://abiclub.of.by/api/yggdrasil/sessionserver/"
+    }
+  ]
+}
